@@ -11,9 +11,13 @@
 |board-update 페이지 라우팅|GET|/board-update|---|board-update.html|게시판 수정 페이지|
 |movie 페이지 라우팅|GET|/movie|---|movie.html|movie list 페이지|
 |movie-detail 페이지 라우팅|GET|/movie-detail|---|movie-detail.html|movie 상세 페이지|
-|board list 페이지 라우팅|GET|테스트3|---|---|---|
-|board list 페이지 라우팅|GET|테스트3|---|---|---|
-|board list 페이지 라우팅|GET|테스트3|---|---|---|
+|---|---|---|---|---|---|
+|board list 조회|GET|/api/board-list|---|{'all_logs': logs}|logs : 게시글 전체 목록|
+|게시글 하나 조회|GET|/api/board/post|{ 'writer_give' : 작성자 }|게시글 상세 정보|id 추가후 request 변경 예정|
+|수정할 게시글 조회|GET|/api/board-update|{ 'content_give' : 내용}|수정 될 게시글 정보|id 추가후 request 변경 예정|
+|게시글 작성|POST|/api/board|{ 'writer_give' : 작성자, 'title_give' : 제목, 'content_give' : 내용 }| { msg : '저장 완료!' } |id 추가후 request 변경 예정|
+|게시글 수정|POST|/api/board-update|{ 'content_give' : 변경 전 내용, ' update_content_give' : 변경 될 내용, 'title_give' : 변경 될 제목 }|{ result : success,'msg' : '완료' }|id 추가후 request 변경 예정|
+|게시글 삭제|POST|/api/delete|{ 'title_give' : 작성자 }|{ 'msg' : '삭제 완료' }|Api 변경 필요|
 
 
 ### image 문서
